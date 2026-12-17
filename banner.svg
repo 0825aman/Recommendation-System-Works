@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180">
+<rect width="900" height="180" rx="16" fill="#16090A"/>
+<path d="M0 170C180 135 300 170 470 122S740 155 900 88V180H0Z" fill="#E50914" opacity=".10"/>
+<g fill="#E50914" opacity=".9"><rect x="715" y="38" width="52" height="105" rx="8"><animate attributeName="y" values="38;48;38" dur="4s" repeatCount="indefinite"/></rect><rect x="778" y="38" width="52" height="105" rx="8" opacity=".75"><animate attributeName="y" values="48;38;48" dur="4s" repeatCount="indefinite"/></rect><rect x="841" y="38" width="52" height="105" rx="8" opacity=".55"/></g>
+<text x="55" y="75" font-family="Segoe UI,Arial,sans-serif" font-size="38" font-weight="700" fill="#FFFFFF">Hybrid Recommendation Intelligence</text>
+<text x="58" y="112" font-family="Segoe UI,Arial,sans-serif" font-size="17" fill="#FFB4B4">Personalised ranking platform</text>
+<text x="58" y="145" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#FFFFFF" opacity=".72">Python • FastAPI • React • PostgreSQL • Docker</text>
+</svg>

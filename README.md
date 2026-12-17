@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/project-hero.svg" width="100%" alt="Hybrid Recommendation Intelligence project banner">
+<img src="./banner.svg" width="100%" alt="Hybrid Recommendation Intelligence project banner">
 
 </div>
 
