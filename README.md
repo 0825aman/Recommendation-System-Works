@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="./assets/project-hero.svg" width="100%" alt="Hybrid Recommendation Intelligence project banner">
+
+</div>
+
 # Hybrid Recommendation Intelligence Platform
 
 A production-oriented hybrid recommendation system inspired by Netflix and YouTube recommendation architectures. Built as a learning and portfolio project using IBM Bob (AI-assisted development).
